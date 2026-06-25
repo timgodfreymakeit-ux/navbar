@@ -1,0 +1,30 @@
+ .NavBar{
+    display: flex;
+    height: 70px;
+    background-color: #f1f1f1;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .NavLink{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+  }
+  
+  .btn{
+    padding: 12px 25px;
+    font-size: 15px;
+    border: none;
+    background-color: blue;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+
+
+  }
+
+  .NavLink a{
+    text-decoration: none;
+     
+  }
